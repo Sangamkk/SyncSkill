@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   Dashboard
+=========================== */
+
+.student-dashboard{
+    min-height:100vh;
+    background:#eef2f7;
+}
+
+.student-dashboard-body{
+    display:flex;
+}
+
+.student-dashboard-content{
+    flex:1;
+    padding:100px 35px 35px;
+    background:#f5f7fb;
+    min-height:100vh;
+}
+
+/* ===========================
+   Welcome Card
+=========================== */
+
+.student-welcome-card{
+    background:#fff;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+.student-welcome-card h1{
+    color:#1f2937;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.student-welcome-card p{
+    color:#6b7280;
+    font-size:15px;
+    line-height:1.6;
+}
+
+/* ===========================
+   Student Info
+=========================== */
+
+.student-info-card{
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    margin-bottom:30px;
+}
+
+.student-info-card h3{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+.student-info-card p{
+    margin-bottom:10px;
+    color:#444;
+    font-size:15px;
+}
+
+/* ===========================
+   Action Cards
+=========================== */
+
+.student-action-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.student-action-btn{
+    height:110px;
+
+    border:none;
+    border-radius:18px;
+
+    background:#fff;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    gap:12px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    font-size:17px;
+    font-weight:600;
+    color:#374151;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.student-action-btn span{
+    font-size:16px;
+}
+
+.student-action-btn:hover{
+    transform:translateY(-6px);
+    background:#2563eb;
+    color:#fff;
+    box-shadow:0 15px 30px rgba(37,99,235,.25);
+}
+
+/* ===========================
+   Hamburger Button
+=========================== */
+
+.student-menu-btn{
+    position:fixed;
+
+    top:15px;
+    left:20px;
+
+    width:46px;
+    height:46px;
+
+    border:none;
+    border-radius:12px;
+
+    background:#fff;
+
+    color:#2563eb;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    box-shadow:0 6px 16px rgba(0,0,0,.15);
+
+    z-index:1200;
+
+    transition:.3s;
+}
+
+.student-menu-btn:hover{
+    background:#2563eb;
+    color:#fff;
+}
+
+/* ===========================
+   Sidebar Wrapper
+=========================== */
+
+.student-sidebar-wrapper{
+
+    position:fixed;
+
+    top:70px;
+
+    left:-270px;
+
+    width:260px;
+
+    height:calc(100vh - 70px);
+
+    transition:.35s ease;
+
+    z-index:1100;
+
+}
+
+.student-sidebar-wrapper.open{
+
+    left:0;
+
+}
+
+/* ===========================
+   Overlay
+=========================== */
+
+.student-sidebar-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.35);
+
+    backdrop-filter:blur(2px);
+
+    z-index:1000;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .student-dashboard-content{
+        padding:90px 20px 20px;
+    }
+
+    .student-action-grid{
+        grid-template-columns:1fr;
+    }
+
+}

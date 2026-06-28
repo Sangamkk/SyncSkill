@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   Sidebar
+=========================== */
+
+.sidebar-content{
+
+    width:260px;
+    height:100vh;
+
+    background:#1e293b;
+
+    display:flex;
+    flex-direction:column;
+
+    padding:25px 20px;
+
+    color:white;
+
+}
+
+/* ===========================
+   Logo
+=========================== */
+
+.sidebar-logo{
+
+    font-size:28px;
+    font-weight:700;
+
+    color:#ffffff;
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    letter-spacing:1px;
+
+}
+
+/* ===========================
+   Menu
+=========================== */
+
+.sidebar-menu{
+
+    list-style:none;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+    flex:1;
+
+}
+
+/* ===========================
+   Menu Item
+=========================== */
+
+.sidebar-item{
+
+    width:100%;
+
+}
+
+/* ===========================
+   Links
+=========================== */
+
+.sidebar-link{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:14px 18px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    color:#d1d5db;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.sidebar-link:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+    transform:translateX(6px);
+
+}
+
+/* ===========================
+   Icons
+=========================== */
+
+.sidebar-icon{
+
+    font-size:18px;
+
+    min-width:20px;
+
+}
+
+/* ===========================
+   Logout Button
+=========================== */
+
+.sidebar-logout-btn{
+
+    width:100%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#dc2626;
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.sidebar-logout-btn:hover{
+
+    background:#b91c1c;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+.sidebar-content::-webkit-scrollbar{
+
+    width:5px;
+
+}
+
+.sidebar-content::-webkit-scrollbar-thumb{
+
+    background:#475569;
+
+    border-radius:10px;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .sidebar-content{
+
+        width:250px;
+
+    }
+
+}

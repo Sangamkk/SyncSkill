@@ -1,0 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   Container
+=========================== */
+
+.uploadcard-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+    background-color: #ffffff;
+
+}
+
+/* ===========================
+   Card
+=========================== */
+
+.uploadcard-card{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:700px;
+
+    background:linear-gradient(
+        145deg,
+        #ffffff,
+        #f8fbff
+    );
+
+    border-radius:22px;
+
+    padding:35px;
+
+    border:1px solid rgba(37,99,235,.08);
+
+    box-shadow:
+        0 15px 35px rgba(15,23,42,.08),
+        0 5px 15px rgba(37,99,235,.08),
+        inset 0 1px 0 rgba(255,255,255,.9);
+
+    transition:all .35s ease;
+
+    overflow:hidden;
+
+}
+
+/* ===========================
+   Title
+=========================== */
+
+.uploadcard-title{
+
+    font-size:30px;
+
+    color:#1f2937;
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    font-weight:700;
+
+}
+
+/* ===========================
+   Form
+=========================== */
+
+.uploadcard-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+/* ===========================
+   Input Group
+=========================== */
+
+.uploadcard-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+/* ===========================
+   Label
+=========================== */
+
+.uploadcard-label{
+
+    margin-bottom:8px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#374151;
+
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+.uploadcard-input{
+
+    height:50px;
+
+    border:1px solid #dbe4f0;
+
+    border-radius:12px;
+
+    padding:0 16px;
+
+    background:#fbfcfe;
+
+    transition:.3s;
+
+}
+
+.uploadcard-input:hover{
+
+    border-color:#93c5fd;
+
+}
+
+.uploadcard-input:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 10px rgba(37,99,235,.15);
+
+}
+
+/* ===========================
+   File Input
+=========================== */
+
+.uploadcard-file{
+
+    padding:12px;
+
+    border:2px dashed #cbd5e1;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    background:#f8fafc;
+
+}
+
+.uploadcard-file:hover{
+
+    border-color:#2563eb;
+
+    background:#eff6ff;
+
+}
+
+/* ===========================
+   Button
+=========================== */
+
+.uploadcard-button{
+
+    margin-top:10px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.uploadcard-button:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .uploadcard-card{
+
+        padding:25px;
+
+    }
+
+    .uploadcard-title{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+    color:#1f2937;
+
+    margin-bottom:30px;
+
+    text-align:center;
+
+}
+
+}
+
+.uploadcard-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+
+    height:220px;
+
+    background:rgba(59,130,246,.12);
+
+    border-radius:50%;
+
+    top:-120px;
+
+    right:-120px;
+
+    filter:blur(50px);
+
+}
+
+.uploadcard-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 30px 60px rgba(15,23,42,.12),
+        0 12px 30px rgba(37,99,235,.15);
+
+}
+
+.uploadcard-file{
+
+    padding:20px;
+
+    border:2px dashed #93c5fd;
+
+    border-radius:14px;
+
+    background:#f8fbff;
+
+    transition:.3s;
+
+}
+
+.uploadcard-file:hover{
+
+    background:#eff6ff;
+
+    border-color:#2563eb;
+
+    transform:scale(1.01);
+
+}
+
+.uploadcard-button{
+
+    margin-top:15px;
+
+    height:52px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #3b82f6
+    );
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.uploadcard-button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 30px rgba(37,99,235,.35);
+
+}

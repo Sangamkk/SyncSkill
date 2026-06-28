@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+/* ==========================
+   Page
+========================== */
+
+.history-container{
+
+    min-height:100vh;
+
+    background:#f5f7fb;
+
+    padding:100px 35px 40px;
+
+}
+
+/* ==========================
+   Header
+========================== */
+
+.history-header{
+
+    margin-bottom:35px;
+
+}
+
+.history-header h1{
+
+    font-size:34px;
+
+    color:#1f2937;
+
+    margin-bottom:8px;
+
+}
+
+.history-header p{
+
+    color:#6b7280;
+
+    font-size:15px;
+
+}
+
+/* ==========================
+   Grid
+========================== */
+
+.history-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(360px,1fr));
+
+    gap:28px;
+
+}
+
+/* ==========================
+   Card
+========================== */
+
+.history-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:28px;
+
+    border:1px solid #e5e7eb;
+
+    box-shadow:
+        0 12px 30px rgba(0,0,0,.08),
+        0 6px 15px rgba(37,99,235,.08);
+
+    transition:.35s;
+
+    overflow:hidden;
+
+}
+
+.history-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+        0 22px 45px rgba(0,0,0,.12),
+        0 10px 25px rgba(37,99,235,.15);
+
+}
+
+/* ==========================
+   Title
+========================== */
+
+.history-title{
+
+    font-size:24px;
+
+    color:#2563eb;
+
+    margin-bottom:18px;
+
+}
+
+.history-card p{
+
+    margin-bottom:12px;
+
+    color:#374151;
+
+    line-height:1.6;
+
+}
+
+/* ==========================
+   Status
+========================== */
+
+.history-status{
+
+    display:inline-block;
+
+    margin-left:8px;
+
+    padding:5px 12px;
+
+    border-radius:20px;
+
+    background:#fee2e2;
+
+    color:#dc2626;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+/* ==========================
+   Button
+========================== */
+
+.history-view-btn{
+
+    width:100%;
+
+    margin-top:18px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #3b82f6
+    );
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.history-view-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(37,99,235,.30);
+
+}
+
+/* ==========================
+   Expanded Section
+========================== */
+
+.history-preview{
+
+    margin-top:25px;
+
+    padding-top:25px;
+
+    border-top:1px solid #e5e7eb;
+
+    animation:fadeIn .35s ease;
+
+}
+
+/* ==========================
+   Certificate Image
+========================== */
+
+.history-image{
+
+    width:100%;
+
+    border-radius:14px;
+
+    border:1px solid #d1d5db;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================
+   AI Details
+========================== */
+
+.history-ai{
+
+    background:#f8fafc;
+
+    border-radius:12px;
+
+    padding:18px;
+
+}
+
+.history-ai p{
+
+    margin-bottom:10px;
+
+    color:#374151;
+
+}
+
+.history-ai p:last-child{
+
+    margin-bottom:0;
+
+}
+
+/* ==========================
+   Animation
+========================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(12px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:768px){
+
+    .history-container{
+
+        padding:90px 18px 30px;
+
+    }
+
+    .history-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .history-title{
+
+        font-size:22px;
+
+    }
+
+}
