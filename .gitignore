@@ -73,3 +73,8 @@ coverage/
 # Git
 # =========================
 .git/
+
+# YOLO Models
+ml/yolov8n.pt
+ml/runs/
+*.pt
